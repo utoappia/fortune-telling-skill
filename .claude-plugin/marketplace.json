@@ -1,0 +1,11 @@
+{
+  "name": "fortune-telling",
+  "owner": { "name": "fortune-telling maintainers" },
+  "plugins": [
+    {
+      "name": "fortune-telling",
+      "source": "./",
+      "description": "Astrology and divination from computed charts: Western astrology, 八字, 紫微斗數, 奇門遁甲, 擇日 and more."
+    }
+  ]
+}

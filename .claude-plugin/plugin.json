@@ -1,0 +1,6 @@
+{
+  "name": "fortune-telling",
+  "description": "Astrology and divination from computed charts: Western astrology, 八字 BaZi, 紫微斗數, 奇門遁甲, 擇日 and more, with Python engines and references distilled from classical and modern books.",
+  "version": "1.0.0",
+  "keywords": ["astrology", "bazi", "ziwei", "qimen", "fengshui", "tarot", "divination", "chinese-metaphysics"]
+}
