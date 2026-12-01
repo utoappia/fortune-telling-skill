@@ -1,6 +1,8 @@
 {
   "name": "fortune-telling",
-  "owner": { "name": "fortune-telling maintainers" },
+  "owner": {
+    "name": "Utoappia"
+  },
   "plugins": [
     {
       "name": "fortune-telling",

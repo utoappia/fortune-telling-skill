@@ -2,6 +2,7 @@
 name: fortune-telling
 description: >-
   Astrology and divination from computed charts: Western astrology, 八字 BaZi, 紫微斗數, 奇門遁甲; on request 七政四餘, tarot, palmistry. Birth charts, horoscopes, compatibility, the year ahead, best dates, 算命.
+license: MIT (LICENSE.txt; data notices in THIRD_PARTY_NOTICES.md)
 ---
 
 # Fortune-telling skill
@@ -294,6 +295,7 @@ Talk about **the result and what the user should care about**, not about how it 
 ```
 SKILL.md                     (this router)
 run.py                       runs the engines: python3 run.py astro|cn|best-time|tarot …
+LICENSE.txt                  MIT; THIRD_PARTY_NOTICES.md: GeoNames (CC BY 4.0), astronomia (MIT), public data
 shared/cities.tsv            offline gazetteer (GeoNames, CC BY 4.0)
 shared/cn-engine/py/         Chinese calendar / 紫微 / 奇門 / 八字 / 擇日 / 五運六氣 / 太乙 / 梅花 / 六爻 / 風水 engine (`cn`)
 shared/zeri.md               擇日 (almanac day selection): terms, scoring, personal checks, sources, gaps

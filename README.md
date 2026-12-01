@@ -76,7 +76,10 @@ folder.
 
 ## Repository layout
 ```
-skills/fortune-telling/   the skill: SKILL.md, run.py, the method folders (GUIDE.md, references/, Python engines)
+skills/fortune-telling/   the skill: SKILL.md, run.py, the method folders (GUIDE.md, references/, Python engines),
+                          LICENSE.txt and THIRD_PARTY_NOTICES.md (copies that travel with the skill)
+LICENSE                   MIT
+THIRD_PARTY_NOTICES.md    the bundled data's licences
 .claude-plugin/           Claude Code plugin and marketplace manifests
 build_zip.py              builds dist/fortune-telling.zip for claude.ai
 ```
@@ -100,3 +103,7 @@ a doctor, and it never advises delaying treatment for a date.
 - No Swiss Ephemeris code or data is included.
 - The references paraphrase and cite their sources by author and page. Classical Chinese texts are quoted from public
   domain editions.
+
+## License
+MIT, © 2026 Utoappia: see [`LICENSE`](LICENSE). The bundled data keeps its own terms (GeoNames: CC BY 4.0; the Moon's
+series via `astronomia`: MIT); see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

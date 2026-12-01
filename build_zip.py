@@ -59,7 +59,7 @@ def main():
                 if f.endswith(".py") and rel != "run.py":
                     with open(path, encoding="utf-8") as fh:
                         pack["files"][rel] = fh.read()
-                elif f.endswith((".md", ".py", ".tsv")):
+                elif f.endswith((".md", ".py", ".tsv", ".txt")):
                     z.write(path, f"{TOP}/{rel}")
         z.writestr(f"{TOP}/engines.json", json.dumps(pack, ensure_ascii=False, separators=(",", ":")))
         n = len(z.namelist())
