@@ -3,7 +3,7 @@
   "owner": {
     "name": "Utoappia"
   },
-  "description": "Utoappia's fortune-telling skill: astrology and Chinese divination from computed charts.",
+  "description": "Fortune-telling skill: astrology and Chinese divination from computed charts.",
   "plugins": [
     {
       "name": "fortune-telling",
