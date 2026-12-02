@@ -1244,8 +1244,8 @@ outdoor work, floods).
 - Collecting a debt: 傷門 = collector. 傷門 克 天乙 → determined collector; 傷門 and 天乙 both 生 值符 → recovered;
   both 克 → not; 天乙 with 天蓬/玄武 克ing 值符 → debtor intends not to pay; 戊 with 開門 in an inner palace → repaid
   soon (張志春). Escalation hints (庚/辛 on 天乙) → "formal channels may become involved" — no legal advice.
-- **VARIANT — the collector** (經典版 卷十 占討債; 法竅 p.106 又法): 經典版 uses **勾陳** (the 白虎 slot in the eight-deity
-  set) as the collector and 天乙 as the debtor: 勾陳 克 天乙 → the collector presses hard; 天乙 克 勾陳 → the collector
+- **VARIANT — the collector** (經典版 卷十 占討債; 法竅 p.106 又法): 經典版 uses **勾陳** (the 白虎 slot among the eight
+  deities) as the collector and 天乙 as the debtor: 勾陳 克 天乙 → the collector presses hard; 天乙 克 勾陳 → the collector
   is intimidated; 生/比和 → collusion, nothing collected; 天乙 生 勾陳 → the collector has been squared. 法竅's 又法
   reverses the roles (天乙 = collector, 勾陳 = debtor). Default 張志春 傷門; name the variant.
 

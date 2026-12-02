@@ -23,7 +23,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SKILL = os.path.join(HERE, "skills", "fortune-telling")
 ZIP = os.path.join(HERE, "dist", "fortune-telling.zip")
 PLUGIN_ZIP = os.path.join(HERE, "dist", "fortune-telling-plugin.zip")
-PLUGIN_FILES = [".claude-plugin/plugin.json", ".claude-plugin/icon.png", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"]
+PLUGIN_FILES = sorted(".claude-plugin/" + f for f in os.listdir(os.path.join(HERE, ".claude-plugin")) if f != "marketplace.json" and not f.startswith(".")) + [
+    "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"]  # the manifest and the icon
 TOP = "fortune-telling"
 MAX_FILES = 200
 FRONT_KEYS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}  # the Agent Skills spec

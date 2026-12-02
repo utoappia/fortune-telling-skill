@@ -18,6 +18,5 @@
   "license": "MIT",
   "author": {
     "name": "Utoappia"
-  },
-  "icon": "./.claude-plugin/icon.png"
+  }
 }

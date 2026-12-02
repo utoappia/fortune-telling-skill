@@ -89,7 +89,7 @@ skills/fortune-telling/   the skill: SKILL.md, run.py, the method folders (GUIDE
                           LICENSE.txt and THIRD_PARTY_NOTICES.md (copies that travel with the skill)
 LICENSE                   MIT
 THIRD_PARTY_NOTICES.md    the bundled data's licences
-.claude-plugin/           Claude Code plugin and marketplace manifests, and the plugin icon (icon.png)
+.claude-plugin/           Claude Code plugin and marketplace manifests, and the plugin icon
 assets/                   icon.svg, the source the icon is drawn from
 build_zip.py              builds dist/fortune-telling.zip and dist/fortune-telling-plugin.zip for claude.ai
 ```
