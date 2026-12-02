@@ -19,5 +19,5 @@
   "author": {
     "name": "Utoappia"
   },
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./assets/icon.png"
 }
