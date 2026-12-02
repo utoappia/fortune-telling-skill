@@ -26,6 +26,9 @@ Charts can be drawn as SVG: Western wheels, the 紫微 命盤, the 奇門 board 
 2. Turn on **Code execution and file creation** in Settings > Capabilities.
 3. Upload the zip in Customize > Skills (+ > Upload a skill).
 
+It can also be added as a plugin: in Customize > Plugins, use Add > Add marketplace with this repository
+(`utoappia/fortune-telling-skill`), or upload `dist/fortune-telling-plugin.zip`, which `build_zip.py` also writes.
+
 ### Claude Code
 As a plugin, from this repository:
 ```
@@ -69,13 +72,15 @@ converted with the ΔT model of Stephenson, Morrison & Hohenkerk (2016) and meas
 engine matches lunar-javascript (calendar and Four Pillars, 1900–2100), iztro (3,000 紫微 charts) and the book
 examples it was checked against.
 
-## Building the upload zip
+## Building the upload zips
 ```sh
 python3 build_zip.py
 ```
-It checks the front matter (name, a description of at most 200 characters) and the file count. claude.ai has
+It writes `dist/fortune-telling.zip` (the skill) and `dist/fortune-telling-plugin.zip` (the plugin: `.claude-plugin/`,
+the icon, README and licences, with the skill under `skills/fortune-telling/`). It checks the front matter (name, a
+description of at most 200 characters) and the file counts. claude.ai has
 accepted at most 200 files per skill, so the build packs the ~60 engine modules into one `engines.json`, which `run.py`
-unpacks to the temp folder on first use. It then runs each engine from the zip and compares the output with this
+unpacks to the temp folder on first use. It then runs each engine from both zips and compares the output with this
 folder.
 
 ## Repository layout
@@ -85,7 +90,8 @@ skills/fortune-telling/   the skill: SKILL.md, run.py, the method folders (GUIDE
 LICENSE                   MIT
 THIRD_PARTY_NOTICES.md    the bundled data's licences
 .claude-plugin/           Claude Code plugin and marketplace manifests
-build_zip.py              builds dist/fortune-telling.zip for claude.ai
+assets/                   the plugin icon (icon.png, drawn from icon.svg)
+build_zip.py              builds dist/fortune-telling.zip and dist/fortune-telling-plugin.zip for claude.ai
 ```
 
 ## Privacy
