@@ -3,11 +3,20 @@
   "owner": {
     "name": "Utoappia"
   },
+  "description": "Utoappia's fortune-telling skill: astrology and Chinese divination from computed charts.",
   "plugins": [
     {
       "name": "fortune-telling",
       "source": "./",
-      "description": "Astrology and divination from computed charts: Western astrology, 八字, 紫微斗數, 奇門遁甲, 擇日 and more."
+      "description": "Astrology and divination from computed charts: Western astrology, 八字 BaZi, 紫微斗數, 奇門遁甲, 擇日 and more, with Python engines and references distilled from classical and modern books.",
+      "category": "lifestyle",
+      "tags": [
+        "astrology",
+        "bazi",
+        "ziwei",
+        "qimen",
+        "divination"
+      ]
     }
   ]
 }

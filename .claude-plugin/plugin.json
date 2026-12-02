@@ -1,7 +1,10 @@
 {
   "name": "fortune-telling",
+  "displayName": "Fortune telling",
   "description": "Astrology and divination from computed charts: Western astrology, 八字 BaZi, 紫微斗數, 奇門遁甲, 擇日 and more, with Python engines and references distilled from classical and modern books.",
   "version": "1.0.0",
+  "homepage": "https://github.com/utoappia/fortune-telling-skill",
+  "repository": "https://github.com/utoappia/fortune-telling-skill",
   "keywords": [
     "astrology",
     "bazi",
@@ -15,5 +18,6 @@
   "license": "MIT",
   "author": {
     "name": "Utoappia"
-  }
+  },
+  "icon": "./.claude-plugin/icon.png"
 }
