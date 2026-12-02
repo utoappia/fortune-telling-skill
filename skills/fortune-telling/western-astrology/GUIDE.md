@@ -94,6 +94,30 @@ Paths in this file are relative to this folder (`western-astrology/`):
 5. **Third parties:** don't analyse someone else's chart for health, fidelity or other private matters without
    their consent. Frame synastry around the asker's own experience.
 
+**Dates far from today** (before about 1600 or after about 2500: historical figures, ancient events, far-future charts):
+- **Year numbering:** the engine counts years astronomically, so 1 BC is `--date 0000-…`, 5 BC is `--date -0004-…`
+  and *n* BC is year 1 − *n*. Dates before 15 October 1582 are read as Julian calendar dates, which is how historical
+  sources give them; don't convert them to Gregorian.
+- **Time zone:** before standard time (late 1800s) clocks kept local time. Use `--tz LMT`, the place's local mean time
+  from its longitude, unless the source gives the hour another way, and say that the hour is approximate.
+- **Accuracy by era:**
+  - The Sun, Moon and planets stay within 2′ from 1001 BC to AD 3000, and the Sun, Mercury and Venus within 25″.
+    That's ample for signs, aspects and degrees.
+  - ΔT (clock time vs ephemeris time) is uncertain by minutes in antiquity and by tens of minutes by AD 3000. That
+    moves the Moon by a few arcminutes but not the Ascendant.
+  - Pluto is tabulated for 1002 BC–AD 3002.
+  - Chiron, Ceres, Pallas, Juno, Vesta and Eris exist only for 1600–2500. Outside that span they come back
+    `approx: true` and can be degrees off; even JPL doesn't compute them there, and Chiron's orbit is chaotic before
+    about AD 700. Leave them out of the reading, or show them only with that caveat.
+- **Uncertain dates:** for a well-known figure whose birth date is unknown or disputed (Jesus, the Buddha, Laozi,
+  ancient rulers), say so first and give the range historians accept, with its main sources. Then read the chart as
+  a traditional or proposed chart: either a few candidate dates side by side, or the one the user names, called a
+  proposal rather than a fact.
+  - Without a recorded hour, treat it as grade D (`--time-unknown`).
+  - Name the date and time you assumed in the reading.
+- **Far future:** the planets are reliable, but the time zone and DST rules of a distant year are a guess. Say that the
+  clock-time-to-chart conversion is an assumption.
+
 **Before giving a reading, check how sensitive the chart is to the birth time:**
 - Is the Ascendant within about 2° of a sign change? Run the chart for ±5–10 minutes.
 - Are the Sun or Moon near a cusp? Check `points[].degree`: below 1° or above 29° means a few minutes change the
@@ -211,6 +235,8 @@ this skill. When a reference is thin on a point, say so rather than filling the 
 
 - **Placidus failures:** above about 66° latitude Placidus and Koch fail and the engine falls back to Porphyry with
   `houseWarning`. Mention it, or switch to Whole Sign or Equal.
+- **`approx: true`:** the body is outside its JPL table (Pluto before 1002 BC or after AD 3002; Chiron, the asteroids
+  and Eris outside 1600–2500), so it can be degrees off. Say so and don't build the reading on it.
 - **Outer planets:** they spend years in a sign. Read them by house and aspect, not by sign, as a personal trait.
 - **House systems:** whole-sign and quadrant houses can disagree. Traditional techniques (profections, lots, ZR) are
   whole-sign; modern cookbooks assume quadrant houses.

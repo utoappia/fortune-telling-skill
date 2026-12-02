@@ -39,6 +39,8 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 - Planets: VSOP87D (P. Bretagnon and G. Francou, IMCCE), truncated at 1e-7 rad.
 - Pluto, Chiron, Ceres, Pallas, Juno, Vesta and Eris: osculating elements from NASA/JPL Horizons.
 - Nutation: the IAU 1980 series (as printed in Meeus, *Astronomical Algorithms*, table 22.A).
+- ΔT: the spline coefficients of Stephenson, Morrison & Hohenkerk (2016), *Proc. R. Soc. A* 472: 20160404, Table S15
+  (2020 update), as distributed with Skyfield (https://rhodesmill.org/skyfield/); measured values from IERS/USNO.
 - Fixed stars: the Yale Bright Star Catalogue, 5th edition (public domain).
 
 ## Books

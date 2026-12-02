@@ -178,7 +178,7 @@ del _m_
 
 
 def smallBodyHelioJ2000(name, jdTt):
-    """Heliocentric position (AU) on the J2000 ecliptic. `inRange` false when extrapolating outside 1700-2300.
+    """Heliocentric position (AU) on the J2000 ecliptic. `inRange` false when extrapolating outside the table (Pluto 1002 BC-AD 3002, the others 1600-2500).
     Returns {"v": [x, y, z], "inRange": bool}."""
     meta = _SB_META_BY_NAME.get(name)
     rows = SB_ROWS.get(name)

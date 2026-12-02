@@ -107,7 +107,8 @@ def termAround(jdUt):
 # ------------------------------------------------------------------ lunisolar months
 # Official almanac deviations from modern astronomy (1900-2100 checked day by day against the published calendar):
 # 1906 4th month began 1906-04-24 (Qing 時憲曆 used older lunar theory; true new moon falls on the 23rd, Beijing time).
-HISTORICAL_OVERRIDES = {2417324: 2417325}
+# 2097 7th month begins 2097-08-07 as in the Hong Kong Observatory table: the new moon is within two minutes of Beijing midnight, inside the Delta T uncertainty for that year (it falls 00:01 on the 8th with the current Delta T forecast).
+HISTORICAL_OVERRIDES = {2417324: 2417325, 2487194: 2487193}
 
 
 def monthStartDay(jdUt):

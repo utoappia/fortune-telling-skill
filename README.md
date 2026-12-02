@@ -60,8 +60,11 @@ Give the birth date, time and place for personal charts; without a time some met
   offline gazetteer (GeoNames cities over 15,000 people) ship in the folder.
 
 **Accuracy.** These Python engines are ports of the project's reference engines and produce identical output on their
-parity suites: 2,460 Chinese-engine cases, 205 Western cases and 830 tarot cases. The Western engine agrees with the
-Swiss Ephemeris within 1.5″ for the planets and 3.5″ for the Moon, and computes the house systems exactly. The Chinese
+parity suites: 2,460 Chinese-engine cases, 207 Western cases and 830 tarot cases. The Western engine agrees with the
+Swiss Ephemeris within 1.5″ for the planets and 3.5″ for the Moon, and computes the house systems exactly. Against
+NASA JPL's DE441 it stays within 2′ for the planets and the Moon from 1001 BC to AD 3000, and within 19″ for Pluto;
+Chiron, the asteroids and Eris are tabulated for 1600–2500 and flagged as approximate outside it. Clock time is
+converted with the ΔT model of Stephenson, Morrison & Hohenkerk (2016) and measured IERS values. The Chinese
 engine matches lunar-javascript (calendar and Four Pillars, 1900–2100), iztro (3,000 紫微 charts) and the book
 examples it was checked against.
 
@@ -97,6 +100,7 @@ a doctor, and it never advises delaying treatment for a date.
 - Planets: VSOP87D (Bretagnon & Francou, IMCCE).
 - Moon: ELP/MPP02 (Chapront & Francou), via the MIT-licensed `astronomia` package.
 - Pluto, Chiron and the asteroids: JPL Horizons.
+- ΔT: Stephenson, Morrison & Hohenkerk (2016), with IERS/USNO measured values.
 - Nutation: IAU 1980.
 - Fixed stars: the Yale Bright Star Catalogue (public domain).
 - Places: [GeoNames](https://www.geonames.org/), licensed CC BY 4.0.
