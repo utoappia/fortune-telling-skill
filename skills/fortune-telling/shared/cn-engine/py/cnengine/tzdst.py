@@ -1,9 +1,8 @@
 # Daylight-saving time in force at an instant, from the IANA tz database files (TZif, RFC 8536). Port of ts/src/tzdst.ts:
 # DST minutes = utoff of the local time type in force (isdst = 1) - utoff of the standard type before or after that spell
-# (the smaller positive difference); after the last transition the POSIX footer decides. Files: $TZDIR, the system tz
-# directories, then the `tzdata` package (where Python's zoneinfo also finds them).
+# (the smaller positive difference); after the last transition the POSIX footer decides. Files: the system tz directories,
+# then the `tzdata` package (where Python's zoneinfo also finds them).
 import math
-import os
 import re
 import struct
 
@@ -85,7 +84,7 @@ def _load(tz):
         return _CACHE[tz]
     r = None
     if _NAME.match(tz):
-        for d in (os.environ.get("TZDIR"), "/usr/share/zoneinfo", "/var/db/timezone/zoneinfo", "/usr/lib/zoneinfo", "/usr/share/lib/zoneinfo", "/etc/zoneinfo"):
+        for d in ("/usr/share/zoneinfo", "/var/db/timezone/zoneinfo", "/usr/lib/zoneinfo", "/usr/share/lib/zoneinfo", "/etc/zoneinfo"):
             if not d:
                 continue
             try:

@@ -10,9 +10,6 @@ _JS_WS = "\t\n\v\f\r                  　﻿"
 
 
 def citiesPath():
-    env = os.environ.get("FT_CITIES")
-    if env and os.path.exists(env):
-        return env
     # same relative path as the TS module: engine/ts/src/core -> fortune-telling/shared (py/western/core has the same depth)
     return os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../../../shared/cities.tsv"))
 

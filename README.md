@@ -76,8 +76,8 @@ examples it was checked against.
 ```sh
 python3 build_zip.py
 ```
-It writes `dist/fortune-telling.zip` (the skill) and `dist/fortune-telling-plugin.zip` (the plugin: `.claude-plugin/`,
-the icon, README and licences, with the skill under `skills/fortune-telling/`). It checks the front matter (name, a
+It writes `dist/fortune-telling.zip` (the skill) and `dist/fortune-telling-plugin.zip` (the plugin: `.claude-plugin/`
+with the icon, the README and licences, with the skill under `skills/fortune-telling/`). It checks the front matter (name, a
 description of at most 200 characters) and the file counts. claude.ai has
 accepted at most 200 files per skill, so the build packs the ~60 engine modules into one `engines.json`, which `run.py`
 unpacks to the temp folder on first use. It then runs each engine from both zips and compares the output with this
@@ -89,8 +89,8 @@ skills/fortune-telling/   the skill: SKILL.md, run.py, the method folders (GUIDE
                           LICENSE.txt and THIRD_PARTY_NOTICES.md (copies that travel with the skill)
 LICENSE                   MIT
 THIRD_PARTY_NOTICES.md    the bundled data's licences
-.claude-plugin/           Claude Code plugin and marketplace manifests
-assets/                   the plugin icon (icon.png, drawn from icon.svg)
+.claude-plugin/           Claude Code plugin and marketplace manifests, and the plugin icon (icon.png)
+assets/                   icon.svg, the source the icon is drawn from
 build_zip.py              builds dist/fortune-telling.zip and dist/fortune-telling-plugin.zip for claude.ai
 ```
 
