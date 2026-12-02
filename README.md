@@ -38,6 +38,7 @@ cp -R skills/fortune-telling ~/.claude/skills/
 ```
 
 ## Try it
+- "Do a reading of my birth chart and see what it says about me."
 - "Read my birth chart: 15 March 1990, 14:30, Taipei."
 - "What does my 八字 say about 2027? Born 1990-03-15 14:30 in Taipei, female."
 - "Find good days next month to sign a contract. I live in Hong Kong."
