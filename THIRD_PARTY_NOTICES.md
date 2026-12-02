@@ -2,10 +2,10 @@
 
 This skill is MIT-licensed (see `LICENSE`). It includes data from the sources below, which keep their own terms.
 
-## GeoNames (the gazetteer, `shared/cities.tsv`)
+## GeoNames (the gazetteer, `shared/cities/`)
 Cities with more than 15,000 people, with their admin-1 and country names, from the GeoNames geographical database
 (https://www.geonames.org/), licensed under the Creative Commons Attribution 4.0 License
-(https://creativecommons.org/licenses/by/4.0/). The data was reformatted into a tab-separated table.
+(https://creativecommons.org/licenses/by/4.0/). The data was reformatted into a tab-separated table, stored in pieces.
 
 ## astronomia (the Moon's ELP/MPP02 series)
 The Moon's series (ELP/MPP02, Chapront & Francou 2003, fitted to DE405) were converted from the `astronomia` package,

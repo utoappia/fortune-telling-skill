@@ -283,7 +283,7 @@ Talk about **the result and what the user should care about**, not about how it 
 
 ## Requirements (nothing to download)
 - **Runtime:** Python 3.10 or newer, standard library only. No `pip install`, no network: the ephemeris (VSOP87D,
-  ELP/MPP02, JPL-fitted small bodies, Yale stars), the gazetteer (`shared/cities.tsv`) and all almanac tables ship in
+  ELP/MPP02, JPL-fitted small bodies, Yale stars), the gazetteer (`shared/cities/`) and all almanac tables ship in
   the folder.
 - **Time zones:** the engines use Python's `zoneinfo` (the system tz database, or the `tzdata` package where there is
   none). If a zone is missing, pass a fixed offset (`--tz +08:00`) and say so.
@@ -296,7 +296,7 @@ Talk about **the result and what the user should care about**, not about how it 
 SKILL.md                     (this router)
 run.py                       runs the engines: python3 run.py astro|cn|best-time|tarot …
 LICENSE.txt                  MIT; THIRD_PARTY_NOTICES.md: GeoNames (CC BY 4.0), astronomia (MIT), public data
-shared/cities.tsv            offline gazetteer (GeoNames, CC BY 4.0)
+shared/cities/               offline gazetteer (GeoNames, CC BY 4.0), in pieces
 shared/cn-engine/py/         Chinese calendar / 紫微 / 奇門 / 八字 / 擇日 / 五運六氣 / 太乙 / 梅花 / 六爻 / 風水 engine (`cn`)
 shared/zeri.md               擇日 (almanac day selection): terms, scoring, personal checks, sources, gaps
 shared/best-time/py/         best-time orchestrator (`best-time`): runs the engines' day/hour scans and ranks them together

@@ -1,4 +1,6 @@
 # Offline gazetteer: fortune-telling/shared/cities.tsv (GeoNames cities15000, CC BY 4.0).  Port of ts/src/core/geo.ts.
+# Where cities.tsv is absent, its pieces in shared/cities/*.tsv are read in name order and joined: the published plugin
+# ships the file split, since the plugin directory reads files only up to 256 KiB.
 # The TS version re-reads the file on every call; here the parsed rows are cached per (path, mtime, size), which
 # gives the same results, and every call returns fresh dicts.
 import os
@@ -17,13 +19,22 @@ def citiesPath():
 _ROWS = {}
 
 
+def _sources(path):
+    if os.path.exists(path):
+        return [path]
+    d = os.path.splitext(path)[0]
+    return [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith(".tsv")]
+
+
 def _rows(path):
-    st = os.stat(path)
-    key = (path, st.st_mtime_ns, st.st_size)
+    paths = _sources(path)
+    key = tuple((p, st.st_mtime_ns, st.st_size) for p, st in ((p, os.stat(p)) for p in paths))
     rows = _ROWS.get(key)
     if rows is None:
-        with open(path, encoding="utf-8", newline="") as fh:
-            text = fh.read()
+        text = ""
+        for p in paths:
+            with open(p, encoding="utf-8", newline="") as fh:
+                text += fh.read()
         rows = []
         for line in text.split("\n"):
             if not line or line.startswith("#"):

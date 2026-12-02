@@ -3,7 +3,7 @@
 
 The engines are plain Python 3.10+ (standard library only). They live next to this file (western-astrology/engine/py,
 shared/cn-engine/py, shared/best-time/py, tarot/engine/py). The claude.ai upload zip packs them into engines.json
-instead, to stay under the upload's file limit; then the first run unpacks them, with shared/cities.tsv, into a folder
+instead, to stay under the upload's file limit; then the first run unpacks them, with the gazetteer in shared/cities/, into a folder
 in the temp directory named after the pack's hash, and later runs reuse it. Either way the engine runs as if started
 directly: same arguments, stdout, stderr and exit code.
 """
@@ -34,7 +34,7 @@ def engine_root():
             with open(path, "w", encoding="utf-8") as f:
                 f.write(text)
         os.makedirs(os.path.join(tmp, "shared"), exist_ok=True)
-        shutil.copyfile(os.path.join(HERE, "shared", "cities.tsv"), os.path.join(tmp, "shared", "cities.tsv"))
+        shutil.copytree(os.path.join(HERE, "shared", "cities"), os.path.join(tmp, "shared", "cities"))
         open(os.path.join(tmp, ".complete"), "w").close()
         try:
             os.rename(tmp, dest)

@@ -4,7 +4,7 @@
     python3 build_zip.py
 
 The skill zip holds one top-level folder, fortune-telling/ (it must match `name:` in SKILL.md), with SKILL.md, the guides and
-references, shared/cities.tsv and run.py. claude.ai has accepted at most 200 files per skill, so the Python engines
+references, the gazetteer (shared/cities/) and run.py. claude.ai has accepted at most 200 files per skill, so the Python engines
 (about 60 modules) are packed into one engines.json, which run.py unpacks into the temp folder on first use; run.py
 runs them loose when they sit next to it (this repository, Claude Code). The plugin zip is this repository's plugin
 layout (.claude-plugin/plugin.json, the icon, README and licenses) with the same packed skill under
