@@ -341,9 +341,9 @@ How to weigh them (陸 ch.4, 培訓資料, 子平真詮 pp.74–77):
   (pp.92–93, 李鴻章 癸未 甲寅 乙亥 己卯): by counting the day master is 很強; adding 寅亥 合 and 亥卯未 makes it 極強
   and pushes the chart into a special structure. Grade strength only after combinations are settled.
 - **三刑 nuance**: 子平真詮 (p.74) admits the meaning of 三刑 is unclear ("取義姑且闕疑"). 三命 (§2.25 ch.21) judges a
-  刑 with the year as host and the other pillars as guests, by the 納音 of the pillars involved: a 刑 whose 納音
-  controls the other "gets in" (刑得入), same-element 納音 is harmful, mutually generating 納音 does not count; host
-  punishing guest and getting in is good, a guest punishing the host is better when it does *not* get in. Do not
+  刑 with the year as 主 and the other pillars as 客, by the 納音 of the pillars involved: a 刑 whose 納音
+  controls the other "gets in" (刑得入), same-element 納音 is harmful, mutually generating 納音 does not count; 主
+  punishing 客 and getting in is good, 客 punishing 主 is better when it does *not* get in. Do not
   present a 刑 as automatically bad.
 - **拱 and 夾** (`--gongjia` → `virtualBranches`; 陸 pp.207–208, 132): two adjacent pillars with the *same stem* whose branches are the
   two ends of a 三合 "拱" the missing middle (庚申 + 庚辰 → 子); branches one apart "夾" the branch between (庚申 +

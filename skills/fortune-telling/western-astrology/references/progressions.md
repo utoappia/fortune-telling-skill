@@ -83,7 +83,7 @@ ASC = atan2( cos RAMC , −( sin RAMC · cos ε + tan φ · sin ε ) )       (ta
 Other historical shortcuts: Hope-Milburn mentions (a) adding 1°/year to the MC and deriving the other cusps from a table of houses, and (b) adding the Sun's arc to the **Ascendant** directly — (b) is not equivalent to any RA-based method and is not recommended (ASC rate is not uniform).
 
 **Behavior notes**
-- The progressed MC moves ≈1°/yr under all non-quotidian methods; the progressed **ASC** speed varies strongly with latitude and sign: signs of **short ascension** (Capricorn→Gemini in the N hemisphere) pass quickly, **long ascension** (Cancer→Sagittarius) slowly. Mason (41°N): Aries rising lasts ~16 years by progression, Libra ~36 years; people with short-ascension rising signs "feel they have lived many different lives". Reverse in the S hemisphere.
+- The progressed MC moves ≈1°/yr under all non-quotidian methods; the progressed **ASC** speed varies strongly with latitude and sign: signs of **short ascension** (Capricorn→Gemini in the N hemisphere) rise quickly, **long ascension** (Cancer→Sagittarius) slowly. Mason (41°N): Aries rising lasts ~16 years by progression, Libra ~36 years; people with short-ascension rising signs "feel they have lived many different lives". Reverse in the S hemisphere.
 - Methods diverge by up to ~1–2° after several decades; rectification-sensitive. Pick one, state it, keep it.
 - Default for this skill: **Solar arc in RA** for MC (and ASC derived from it), with SA-long as an acceptable alternative; Naibod as a cross-check.
 
