@@ -29,7 +29,7 @@ Charts can be drawn as SVG: Western wheels, the 紫微 命盤, the 奇門 board 
 ### Claude Code
 As a plugin, from this repository:
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add utoappia/fortune-telling-skill
 /plugin install fortune-telling@fortune-telling
 ```
 Or copy the skill folder into your skills directory:
